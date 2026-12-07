@@ -1,4 +1,4 @@
-# ---------------------------------------------------------------------------
+ # ---------------------------------------------------------------------------
 # Python
 # ---------------------------------------------------------------------------
 __pycache__/
@@ -12,6 +12,11 @@ __pycache__/
 venv/
 env/
 ENV/
+
+# Per-module environment for the serverless homework. Kept out of the part 2
+# project because onnxruntime is not a part 2 dependency (module 10 uses
+# TensorFlow Serving), and .venv/ does not match this name.
+.venv-hw09/
 
 # Packaging / build output
 build/
@@ -78,17 +83,25 @@ desktop.ini
 part2-deep-learning-serving/08-deep-learning/data/
 part2-deep-learning-serving/08-deep-learning/data.zip
 
+# Homework 09 downloads: reference ONNX pair and sample image.
+# The walkthrough re-fetches them and checks them against asset_manifest.json.
+# *.onnx alone does not match the .onnx.data file, so both are listed.
+part2-deep-learning-serving/09-serverless/*.onnx
+part2-deep-learning-serving/09-serverless/*.onnx.data
+part2-deep-learning-serving/09-serverless/sample.jpeg
+
 # Personal working notes (remove this line if you want them tracked)
 .local/
 
 # ---------------------------------------------------------------------------
 # Deliberately NOT ignored (tracked on purpose)
 # ---------------------------------------------------------------------------
-# *.log             - run logs under 07-midterm/diagnostics/ are shared evidence.
-# *.jsonl           - per-process capture records.
-# *.bin             - 05-deployment/pipeline.bin is used by the Dockerfile.
-# *.csv, *.arff     - course and project datasets.
+# *.log - run logs under 07-midterm/diagnostics/ are shared evidence.
+# *.jsonl - per-process capture records.
+# *.bin - 05-deployment/pipeline.bin is used by the Dockerfile.
+# *.csv, *.arff - course and project datasets.
+# WALKTHROUGH.md- homework 09 run order and rationale; contains no answers.
 # uv.lock, .python-version, pyproject.toml - environment reproducibility.
 #
 # Narrowly ignore large throwaway artifacts when needed, e.g.:
-#   07-midterm/scratch/
+# 07-midterm/scratch/
