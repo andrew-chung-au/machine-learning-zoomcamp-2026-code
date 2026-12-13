@@ -63,3 +63,10 @@ This homework deploys the lead-scoring API from Homework 5 to a local Kubernetes
 - `3`
 
 ---
+
+## 9. Describe one practical idea you took from this module
+
+**Answer:**  
+- `A Service doesn't point at pods by name. It finds them through a label selector, app: subscription, which must match the labels in the Deployment's pod template. That makes pods replaceable: when Kubernetes restarts or scales them, the Service keeps routing to whichever pods carry the label.`
+
+---
